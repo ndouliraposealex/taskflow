@@ -1,6 +1,6 @@
 # TaskFlow 🗂️
 > Application de gestion de tâches personnelles — Projet Dev Frontend 2025-2026
-
+//Travail realisé par Diamilatou Diallo
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)](https://typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-06B6D4?logo=tailwindcss)](https://tailwindcss.com)
